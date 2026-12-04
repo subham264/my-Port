@@ -50,8 +50,8 @@ const PROJECTS: ProjectItem[] = [
       "Fast responsive reading & revision experience",
     ],
     image: "/work-ai.png",
-    tech: ["Next.js", "Gemini AI", "MongoDB", "Render"],
-    link: "https://learnwith-aiclient-q61v.onrender.com",
+    tech: ["Next.js", "Gemini AI", "MongoDB", "AWS Amplify"],
+    link: "https://learnwith-ai.amplify.app/",
   },
   {
     number: "03",
